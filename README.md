@@ -150,3 +150,7 @@ Give a ⭐ if this project helped you!
 <div align="center">
 Made with ❤️ by Jo-nah-cyber
 </div>
+
+**project look **
+<img width="1479" height="937" alt="image" src="https://github.com/user-attachments/assets/494c611f-6bfd-4920-92e7-464e5cd3ab3f" />
+
